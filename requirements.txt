@@ -1,0 +1,9 @@
+gradio==4.44.0
+librosa
+soundfile
+numpy
+scipy
+torch
+torchaudio
+demucs
+pydub
